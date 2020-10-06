@@ -1,11 +1,17 @@
 name TBD -- I want to think of a goodreads theme to focus on over the weekend if that's okay
 
 ### Hosting on Heroku (10/10/20)
-### User Auth
+### User Auth (10/13)
 * login & logout for users
 * users can ONLY browse books & see reviews without logging in
-### Books List
-### Reviews
-### Profile
-### Book Discovery
-### Production README
+### Books List (10/15)
+* renders a list of books available to put on a bookshelf, currently reading list, or have reviews
+### Reviews (10/16)
+* users will be able to give reviews for books from the book list
+* reviews will contain star ratings (out of 5) and a mandatory text input 
+### Profile (10/18)
+* user profile that renders bookshelf, currently reading list, and friends list 
+### Book Discovery (10/20)
+* users will see random books from the book list rendered on their home page
+* (in the future) books will have tags that improve the list of books rendered on a user's home page to match the tags of the books the user has read
+### Production README (10/22)
