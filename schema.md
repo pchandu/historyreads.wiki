@@ -10,8 +10,25 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-- index on `username, unique: true`
-- index on `email, unique: true`
-- index on `session_token, unique: true`
 **review**
+| column name       | data type | details                   |
+| :---------------- | :-------: | :------------------------ |
+| `id`              |  integer  | not null, primary key     |
+| `book_id`         |  integer  | not null, primary key     |
+| `user_id`         |  integer  | not null                  |
+| `star_rating`     |  integer  | not null                  |
+| `body`            |  string   | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
 **books**
+| column name       | data type | details                   |
+| :---------------- | :-------: | :------------------------ |
+| `id`              |  integer  | not null, primary key     |
+| `date_published`  |  integer  | not null                  |
+| `author`          |  string   | not null                  |
+| `body`            |  string   | not null                  |
+| `ISBN`            |  string   | not null                  |
+| `date_read`       | datetime  |                           |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
