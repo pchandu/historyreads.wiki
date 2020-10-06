@@ -10,6 +10,9 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+- index on `username, unique: true`
+- index on `email, unique: true`
+- index on `session_token, unique: true`
 **review**
 | column name       | data type | details                   |
 | :---------------- | :-------: | :------------------------ |
@@ -20,6 +23,8 @@
 | `body`            |  string   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
+- index on `book_id, unique: true`
 
 **books**
 | column name       | data type | details                   |
@@ -32,3 +37,4 @@
 | `date_read`       | datetime  |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+- index on `isbn, unique: true`
