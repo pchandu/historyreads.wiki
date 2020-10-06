@@ -28,7 +28,7 @@
 | `date_published`  |  integer  | not null                  |
 | `author`          |  string   | not null                  |
 | `body`            |  string   | not null                  |
-| `ISBN`            |  string   | not null                  |
+| `isbn`            |  string   | not null                  |
 | `date_read`       | datetime  |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
