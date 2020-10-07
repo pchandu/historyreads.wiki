@@ -18,8 +18,8 @@
 | column name       | data type | details                   |
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
-| `book_id`         |  integer  | not null, primary key     |
-| `user_id`         |  integer  | not null                  |
+| `book_id`         |  integer  | not null, foreign key     |
+| `user_id`         |  integer  | not null, foreign key     |
 | `star_rating`     |  integer  | not null                  |
 | `body`            |  string   | not null                  |
 | `created_at`      | datetime  | not null                  |
