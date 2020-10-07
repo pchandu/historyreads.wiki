@@ -2,6 +2,6 @@ Welcome to the goodreads_clone wiki!
 
 # Goodreads Design Documents
 
-* MVP list
+* [MVP List](https://github.com/pchandu/goodreads_clone/wiki/MVP-List)
 * schema
 * state 
