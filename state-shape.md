@@ -1,7 +1,8 @@
-```js 
+```{
+entities: {
+   users: {
+               
 
-testing
 
-
-
-```
+ }
+}
