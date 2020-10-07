@@ -4,4 +4,4 @@ Welcome to the goodreads_clone wiki!
 
 * [MVP List](https://github.com/pchandu/goodreads_clone/wiki/MVP-List)
 * [schema](https://github.com/pchandu/goodreads_clone/wiki/schema)
-* state 
+* [state shape](https://github.com/pchandu/goodreads_clone/wiki/state-shape)
