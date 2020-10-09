@@ -32,7 +32,7 @@
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
 | `title`           |  string   | not null                  |
-| `date_published`  |  integer  | not null                  |
+| `date_published`  |  datetime | not null                  |
 | `author`          |  string   | not null                  |
 | `body`            |  string   | not null                  |
 | `isbn`            |  string   | not null                  |
