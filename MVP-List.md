@@ -6,6 +6,7 @@ name TBD -- I want to think of a goodreads theme to focus on over the weekend if
 * users can ONLY browse books & see reviews without logging in
 ### 3. Books List (10/15, 2 days)
 * renders a list of books available to put on a bookshelf, currently reading list, or have reviews
+* books have show pages
 ### 4. Reviews (10/16, 1 day)
 * users will be able to give reviews for books from the book list
 * reviews will contain star ratings (out of 5) and a mandatory text input 
