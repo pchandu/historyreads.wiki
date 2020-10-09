@@ -21,3 +21,4 @@ average rating: 3.75
  },
 session: { currentUserId: 20 }
 }
+```js
