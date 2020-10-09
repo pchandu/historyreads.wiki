@@ -31,6 +31,7 @@
 | column name       | data type | details                   |
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
+| `title`           |  string   | not null                  |
 | `date_published`  |  integer  | not null                  |
 | `author`          |  string   | not null                  |
 | `body`            |  string   | not null                  |
