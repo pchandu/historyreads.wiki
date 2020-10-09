@@ -46,7 +46,7 @@
 | `id`              |  integer  | not null, primary key     |
 | `book_id`         |  integer  | not null, foreign key     |
 | `user_id`         |  integer  | not null, foreign key     |
-| `reviewed?`       |  boolean  | not null                  |
-| `read?`           |  boolean  | not null                  |
+| `reviewed?`       |  boolean  | not null, default false   |
+| `read?`           |  boolean  | not null, default false   |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
