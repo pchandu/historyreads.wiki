@@ -40,6 +40,22 @@
                             isbn: 1234567900,
                                 description: "Investing in your life"
             },
+        userBooks: {
+            1: {
+                id: 1,
+                userId: 1,
+                bookId: 1,
+                reviewed?: F,
+                read?: F,
+            },
+            2: {
+                id: 2,
+                userId: 2,
+                bookId: 2,
+                reviewed?: T,
+                read?: F,
+            }
+        }
     },
     ui: {
         loading: true / false,
