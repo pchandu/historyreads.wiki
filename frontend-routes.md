@@ -5,9 +5,9 @@
 + `/signup`
   + `SessionForm`
 + `/users/:userId`
-  + `ProfileComponent`
+  + `ProfileShowComponent`
 + `/books/:bookId`
-  + `BookComponent`
+  + `BookShowComponent`
 + `/books`
   + `BookIndex`
      + `BookIndexItems`
