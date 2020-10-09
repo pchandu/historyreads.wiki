@@ -1,4 +1,4 @@
-name TBD -- I want to think of a goodreads theme to focus on over the weekend if that's okay
+name TBD -- I want to think of a goodreads theme to focus on over the weekend if that's okay. Goodreads is an app where users can upload reviews for books they've read and manage their "bookshelves", a place where they can store books they have read and want to read.
 
 ### 1. Hosting on Heroku (10/10/20)
 ### 2. User Auth (10/13, 3 days)
