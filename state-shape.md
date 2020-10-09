@@ -14,9 +14,9 @@ entities: {
  reviews: {
         1: {
           id: 1,
-        book: The Road to Character
+        book: "The Road to Character",
         body: "this was one of the books I've ever read!",
-average rating: 3.75
+averageRating: 3.75,
        }
  },
 session: { currentUserId: 20 }
