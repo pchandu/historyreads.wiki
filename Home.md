@@ -6,4 +6,4 @@ Welcome to the goodreads_clone wiki!
 * [Database Schema](https://github.com/pchandu/goodreads_clone/wiki/schema)
 * [Sample State](https://github.com/pchandu/goodreads_clone/wiki/sample-state)
 * [Backend Routes](https://github.com/pchandu/goodreads_clone/wiki/backend-routes)
-* [Frontend Routes](https://github.com/pchandu/goodreads_clone/wiki/frontend-routes)
+* [Frontend Routes & Components](https://github.com/pchandu/goodreads_clone/wiki/frontend-routes)
