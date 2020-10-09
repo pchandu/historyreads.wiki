@@ -40,9 +40,13 @@
 | `updated_at`      | datetime  | not null                  |
 - index on `isbn, unique: true`
 
-**user_books**
+**users_books**
 | column name       | data type | details                   |
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
 | `book_id`         |  integer  | not null                  |
 | `user_id`         |  integer  | not null                  |
+| `reviewed?`       |  boolean  | not null                  |
+| `read?`           |  boolean  | not null                  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
