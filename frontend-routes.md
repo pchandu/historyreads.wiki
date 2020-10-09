@@ -6,10 +6,9 @@
   + `SessionForm`
 + `/users/:userId`
   + `ProfileComponent`
-+ `/reviews`
-  + `ReviewForm`
 + `/books/:bookId`
   + `BookComponent`
 + `/books`
-  + `BookContainerComponent`
+  + `BookIndex`
+     + `BookIndexItems`
 
