@@ -14,4 +14,4 @@ name TBD -- I want to think of a goodreads theme to focus on over the weekend if
 ### 6. Book Discovery (10/20, 2 days)
 * users will see random books from the book list rendered on their home page
 * (in the future) books will have tags that improve the list of books rendered on a user's home page to match the tags of the books the user has read
-### 7. Production README (10/22, 2 days)
+### 7. Production README (10/22, 1 days)
