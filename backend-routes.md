@@ -10,7 +10,7 @@
 * `DELETE /api/session - log out`
 ### `books` 
 * `GET /api/books` -- retrieves books from book list
-* `GET /api/books/:bookID` -- retrieves a single book
+* `GET /api/books/:book_id` -- retrieves a single book
 ### `reviews`
-* `GET /api/books/:bookID/reviews` -- retrieves reviews for a single book
-* `POST /api/books/:bookID/review` -- creates a new review for a particular book 
+* `GET /api/books/:book_id/reviews` -- retrieves reviews for a single book
+* `POST /api/books/:book_id/review` -- creates a new review for a particular book 
