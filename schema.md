@@ -14,7 +14,7 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
-**review**
+**reviewsw**
 | column name       | data type | details                   |
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
@@ -39,3 +39,10 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 - index on `isbn, unique: true`
+
+**user_books**
+| column name       | data type | details                   |
+| :---------------- | :-------: | :------------------------ |
+| `id`              |  integer  | not null, primary key     |
+| `book_id`         |  integer  | not null                  |
+| `user_id`         |  string   | not null                  |
