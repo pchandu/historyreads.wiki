@@ -13,5 +13,5 @@
 * `GET /api/books/:book_id` -- retrieves a single book
 ### `reviews`
 * `POST /api/books/:book_id/review` -- creates a new review for a particular book 
-* `UPDATE` 
-* `DELETE`
+* `UPDATE /api/books/:book_id/review` --  publisher of review can update the review
+* `DELETE /api/books/:book_id/review` -- publisher of the review can delete the review
