@@ -1,6 +1,6 @@
 ```js
 {
-entities: {
+  entities: {
    users: {
        1: {
           id: 1,
@@ -11,7 +11,7 @@ entities: {
     username: test2,
        }
       },
- reviews: {
+  reviews: {
         1: {
           id: 1,
         book: "The Road to Character",
