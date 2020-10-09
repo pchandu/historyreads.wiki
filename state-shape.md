@@ -4,11 +4,11 @@ entities: {
    users: {
        1: {
           id: 1,
-    username: test1
+    username: test1,
        },
        2: {
           id: 1,
-    username: test2
+    username: test2,
        }
       },
  reviews: {
