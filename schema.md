@@ -35,7 +35,7 @@
 | `date_published`  |  datetime | not null                  |
 | `author`          |  string   | not null                  |
 | `body`            |  string   | not null                  |
-| `isbn`            |  string   | not null                  |
+| `isbn`            |  integer  | not null                  |
 | `date_read`       | datetime  |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
